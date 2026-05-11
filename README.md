@@ -1,10 +1,31 @@
-- 👋 Hi, I’m @AlexShohet2024
-- 👀 I’m interested in building wearable applications to help improve recovery outcomes for people with addiction and mental health conditions.
-- 🌱 I’m currently learning about how to connect Zepp OS to our application...
-- 💞️ I’m looking to collaborate on Zepp OS integration ...
-- 📫 How to reach me Telegram @Alexshohet...
-- 😄 Pronouns: he...
-- ⚡ Fun fact: I've been in recovery for a long time...
+# Hi, I'm Alex
+
+I am building wearable applications that support better recovery outcomes for
+people affected by addiction and mental health conditions.
+
+## Current Focus
+
+- Learning how to connect Zepp OS devices to an application.
+- Exploring practical wearable workflows for recovery support.
+- Looking for collaborators with Zepp OS integration experience.
+
+## Collaboration
+
+If you are interested in wearable health technology, Zepp OS, or recovery
+support tools, reach out on Telegram: `@Alexshohet`.
+
+## Repository Status
+
+This is currently a GitHub profile repository. It does not contain application
+source code, public APIs, setup scripts, or operational runbooks yet.
+
+When technical project files are added, the documentation should include:
+
+- Setup steps and required development tools.
+- Device or platform constraints, especially for Zepp OS integrations.
+- Public interfaces and example usage for any shared modules.
+- Troubleshooting notes for pairing, synchronization, and data flow issues.
+- Operational runbooks for any deployed services or release workflows.
 
 <!---
 AlexShohet2024/AlexShohet2024 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
